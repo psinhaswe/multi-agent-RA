@@ -1,0 +1,52 @@
+[
+  {
+    "source_id": "ai-ml-001",
+    "title": "Retrieval-Augmented Generation",
+    "text": "Retrieval-augmented generation, or RAG, combines information retrieval with text generation. A retriever finds relevant passages from a corpus, and a language model uses those passages as context to produce an answer. RAG improves factual grounding because answers can be tied back to external documents."
+  },
+  {
+    "source_id": "ai-ml-002",
+    "title": "Vector Search With Embeddings",
+    "text": "Vector search represents documents and queries as dense embeddings. Similarity search compares vectors to find semantically related content. FAISS is a library designed for efficient similarity search and clustering over dense vectors."
+  },
+  {
+    "source_id": "ai-ml-003",
+    "title": "Sentence-BERT Embeddings",
+    "text": "Sentence-BERT adapts transformer models to produce sentence embeddings. These embeddings are useful for semantic search, clustering, paraphrase mining, and retrieval workflows because similar sentences are close in vector space."
+  },
+  {
+    "source_id": "ai-ml-004",
+    "title": "Multi-Agent LLM Systems",
+    "text": "Multi-agent LLM systems split work across specialized agents. A router can decide the workflow, a search agent can retrieve evidence, an analysis agent can synthesize an answer, and a citation agent can validate whether the output references real sources."
+  },
+  {
+    "source_id": "ai-ml-005",
+    "title": "LangGraph Orchestration",
+    "text": "LangGraph is a framework for building stateful agent workflows. It models an application as a graph of nodes and edges, making it suitable for multi-step LLM systems that need routing, persistence, and observable state transitions."
+  },
+  {
+    "source_id": "ai-ml-006",
+    "title": "Grounding and Citations",
+    "text": "Grounding measures whether a generated answer is supported by provided evidence. Citation validation checks that source references in the answer correspond to retrieved documents and helps detect unsupported or fabricated references."
+  },
+  {
+    "source_id": "ai-ml-007",
+    "title": "LLM Observability",
+    "text": "Production LLM applications need observability metrics such as latency, token usage, throughput, and estimated cost. Per-step latency helps identify whether retrieval, generation, validation, or orchestration is the bottleneck."
+  },
+  {
+    "source_id": "ai-ml-008",
+    "title": "Model Context Protocol",
+    "text": "The Model Context Protocol, or MCP, provides a standard way for clients to call external tools and access context. Exposing a citation validator as an MCP server lets other compatible clients reuse the grounding check independently."
+  },
+  {
+    "source_id": "ai-ml-009",
+    "title": "Cloud Run for APIs",
+    "text": "Google Cloud Run runs containerized applications as autoscaling services. It is well suited for FastAPI applications because containers can scale down when idle and scale up as request volume increases."
+  },
+  {
+    "source_id": "ai-ml-010",
+    "title": "Evaluation of RAG Systems",
+    "text": "RAG evaluation often combines automated checks with expected keywords, citation validation, and latency or cost reporting. A small test set can track regressions and provide pass rates for answer quality and grounding."
+  }
+]
